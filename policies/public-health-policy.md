@@ -4,7 +4,7 @@ This document outlines current public health policies in developing nations, foc
 
 ## Waterborne Diseases
 
-Policies often focus on improving water sanitation and hygiene (WASH) infrastructure. For instance, many sub-Saharan African nations have adopted national WASH policies aiming for universal access to safe drinking water by 2030, aligning with SDG 6. However, climate change-induced extreme weather events (floods, droughts) frequently disrupt these systems, leading to increased outbreaks of cholera, typhoid, and diarrheal diseases. Policy gaps exist in climate-resilient WASH infrastructure development and rapid response mechanisms for waterborne disease outbreaks post-disaster.
+Current policies frequently prioritize the enhancement of water sanitation and hygiene (WASH) infrastructure. For instance, many sub-Saharan African nations have adopted national WASH policies aiming for universal access to safe drinking water by 2030, aligning with SDG 6. However, climate change-induced extreme weather events (floods, droughts) frequently disrupt these systems, leading to increased outbreaks of cholera, typhoid, and diarrheal diseases. Policy gaps exist in climate-resilient WASH infrastructure development and rapid response mechanisms for waterborne disease outbreaks post-disaster.
 
 *   **Data Reference:** WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene, 2023 Report.
 *   **Policy Example:** National WASH Policy of Ethiopia (2019), emphasizing community-led total sanitation and hygiene.
